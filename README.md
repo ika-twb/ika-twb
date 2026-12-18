@@ -2,15 +2,20 @@
 - Factory Builder @ Nauvis
 - DOOM II MapMaker
 
-Currently digging into:
-- Kubernetes, Prometheus, OpenTelemetry, ChaosMesh
-- Aliyun Cloud API / cloud-native observability
-- eBPF (Cilium, Tetragon)
-- Inference infra: vLLM, Ray Serve (learning)
+Technical interests
+- Observability: adaptive sampling, high-cardinality telemetry, continuous profiling, observability overhead
+- Reliability Engineering: error budgets, overload control, twisting the occasional arm, alerts worth waking up for
+- Distributed Systems: i dont know anything about distributed systems
+- Performance Analysis: tail latency, queueing theory, off-CPU analysis, scheduler latency, thank you gregg
+- Systems Security: runtime security, sandboxing, eBPF, hardware side channels
 
-Tinkering:
-- FreeBSD, RISC-V
+Off the clock
+- keyboards: i like 36 keys, ortho mecha ergo split, see my QMK/ZMK configs with timeless home row mods (thank you urob).
+- braindump in yaml: the ultimate form of structured self-expression
+  - ' if think no write, you only think you think ' : lamp port
+- sleep: the sun has fallen
+- creativity: i like to design puzzles and offhand obscure references
+- normal human things: diet, exercise, meditate, keep mind peace, fight inner demons
+- programming: i write lisp, the rest i review
 
-Writes:
-- Daily: Python, Go, Bash
-- Also: Haskell, Common Lisp, Clojure
+<img src="observability.png" width="480">
