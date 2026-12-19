@@ -4,7 +4,7 @@
 
 Technical interests
 - Observability: adaptive sampling, high-cardinality telemetry, continuous profiling, observability overhead
-- Reliability Engineering: error budgets, overload control, twisting the occasional arm, alerts worth waking up for
+- Reliability Engineering: error budgets, overload control, twisting the odd arm, alerts worth waking up for
 - Distributed Systems: i dont know anything about distributed systems
 - Performance Analysis: tail latency, queueing theory, off-CPU analysis, scheduler latency, thank you gregg
 - Systems Security: runtime security, sandboxing, eBPF, hardware side channels
